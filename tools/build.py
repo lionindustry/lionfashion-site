@@ -8,6 +8,7 @@ The build stops and lists any English text that has no Spanish translation.
 import json, os, re, shutil, sys, html, hashlib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from guides import GUIDES, GUIDES_INDEX
+from news import NEWS, NEWS_INDEX
 from datetime import date
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -69,8 +70,12 @@ PAGES = [
               'Respuestas breves a lo que las marcas suelen preguntar en los primeros correos. Si su pregunta no está aquí, envíela con el formulario de cotización al final de la página.')),
 ]
 
-PAGES.insert(len(PAGES) - 1, GUIDES_INDEX)   # nav order: ..., Factory, Guides, FAQ
+PAGES.insert(len(PAGES) - 1, GUIDES_INDEX)   # nav order: ..., Factory, Guides, News, FAQ
+PAGES.insert(len(PAGES) - 1, NEWS_INDEX)
 GUIDE_PAGES = [dict(g, slug='guides/' + g['slug'], kind='guide', nav=g['h1']) for g in GUIDES]
+NEWS = sorted(NEWS, key=lambda n: n['published'], reverse=True)   # newest first
+NEWS_PAGES = [dict(n, slug='news/' + n['slug'], kind='news', nav=n['h1']) for n in NEWS]
+ARTICLE_KINDS = ('guide', 'news')
 
 # ---------------------------------------------------------------- products (EN, ES)
 P = [
@@ -151,9 +156,10 @@ ES_NEW = {
  'Published':'Publicado', 'Updated':'Actualizado', 'Related pages':'Páginas relacionadas', 'Get a quote for your brand':'Pida una cotización para su marca',
  'Send your styles, fabrics and quantities and we reply with questions or a first quote.':'Envíe sus modelos, telas y cantidades y le responderemos con preguntas o una primera cotización.',
  'Start your request':'Iniciar su solicitud',
+ 'News':'Noticias', 'Read the article':'Leer el artículo', 'Article':'Artículo', 'Sources':'Fuentes',
  'Planning your first order? These guides explain the steps, the programs and the fabrics.':'¿Planea su primer pedido? Estas guías explican los pasos, los programas y las telas.',
 }
-for g in GUIDES:
+for g in GUIDES + NEWS:
     ES_NEW[g['h1'][0]] = g['h1'][1]; ES_NEW[g['desc'][0]] = g['desc'][1]
 for (qe, qs), (ae, as_) in FAQ: ES_NEW[qe] = qs; ES_NEW[ae] = as_
 for pg in PAGES:
@@ -217,8 +223,9 @@ def footer():
 
 def crumbs(pg):
     if not pg['slug']: return ''
-    mid = '<a href="/guides/">Guides</a><span aria-hidden="true">/</span>' if pg.get('kind') == 'guide' else ''
-    last = 'Guide' if pg.get('kind') == 'guide' else esc(pg["nav"][0])
+    sep = '<span aria-hidden="true">/</span>'
+    mid = {'guide': f'<a href="/guides/">Guides</a>{sep}', 'news': f'<a href="/news/">News</a>{sep}'}.get(pg.get('kind'), '')
+    last = {'guide': 'Guide', 'news': 'Article'}.get(pg.get('kind')) or esc(pg["nav"][0])
     return f'<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span>{mid}<span>{last}</span></nav>'
 
 def page_head(pg):
@@ -254,12 +261,19 @@ def guides_section(exclude=None, heading='Guides for buyers'):
     return (f'<section class="block" id="guides"><div class="wrap"><div class="head"><div><p class="eyebrow">Guides</p><h2>{esc(heading)}</h2></div>'
             f'<p class="lede">Planning your first order? These guides explain the steps, the programs and the fabrics.</p></div><div class="gcards">{items}</div></div></section>')
 
+def news_card(n):
+    return (f'<a class="gcard" href="/news/{n["slug"]}/"><span class="gimg"><img src="/img/{n["img"]}" alt="" loading="lazy" width="1400" height="652"></span>'
+            f'<span class="gbody"><span class="gdate mono"><time datetime="{n["published"]}">{n["published"]}</time></span><h3>{esc(n["h1"][0])}</h3><p>{esc(n["desc"][0])}</p><span class="go">Read the article</span></span></a>')
+
 def article_html(g, lang):
     i = 0 if lang == 'en' else 1
-    rel = ''.join(f'<a href="/{p["slug"]}/">{esc(p["h1"][i] if p.get("h1") else p["nav"][i])}</a>' for sl in g['related'] for p in PAGES if p['slug'] == sl)
+    rel = ''.join(f'<a href="/{p["slug"]}/">{esc(p["h1"][i] if p.get("h1") else p["nav"][i])}</a>' for sl in g['related'] for p in PAGES + GUIDE_PAGES + NEWS_PAGES if p['slug'] == sl)
     pub, upd = ('Published', 'Updated') if lang == 'en' else ('Publicado', 'Actualizado')
     dates = f'<span>{pub} <time datetime="{g["published"]}">{g["published"]}</time></span>' + (f'<span>{upd} <time datetime="{g["updated"]}">{g["updated"]}</time></span>' if g['updated'] != g['published'] else '')
     body = g['body'][i]
+    if g.get('sources'):
+        body += (f'<h2>{"Sources" if lang == "en" else "Fuentes"}</h2><ol class="sources">'
+                 + ''.join(f'<li><a href="{esc(u)}" rel="noopener" target="_blank">{esc(t)}</a></li>' for t, u in g['sources']) + '</ol>')
     if lang == 'es': body = re.sub(r'href="/(?!/|img/|assets/)', 'href="/es/', body)
     cta = (('Get a quote for your brand', 'Send your styles, fabrics and quantities and we reply with questions or a first quote.', 'Start your request', 'Related pages') if lang == 'en' else
            ('Pida una cotización para su marca', 'Envíe sus modelos, telas y cantidades y le responderemos con preguntas o una primera cotización.', 'Iniciar su solicitud', 'Páginas relacionadas'))
@@ -308,7 +322,9 @@ def body_for(pg):
         return page_head(pg) + '\n' + faq_html(FAQ) + '\n' + guides_section()
     if s == 'guides':
         return page_head(pg) + '\n<section class="block" id="guide-list"><div class="wrap"><div class="gcards">' + ''.join(guide_card(g) for g in GUIDES) + '</div></div></section>'
-    if pg.get('kind') == 'guide':
+    if s == 'news':
+        return page_head(pg) + '\n<section class="block" id="news-list"><div class="wrap"><div class="gcards">' + ''.join(news_card(n) for n in NEWS) + '</div></div></section>'
+    if pg.get('kind') in ARTICLE_KINDS:
         return '@@ARTICLE@@'
     cat = pg['cat']
     cards = ''.join(card(p) for p in P if p[0] == cat)
@@ -338,14 +354,14 @@ def ld(pg, lang):
     g.append({"@type": "WebPage", "@id": absu(lang, pg['slug']) + "#page", "url": absu(lang, pg['slug']), "name": pg['title'][i],
               "description": pg['desc'][i], "inLanguage": lang, "isPartOf": {"@type": "WebSite", "name": "Lion Fashion", "url": SITE + "/"},
               "publisher": {"@id": SITE + "/#org"}})
-    if pg.get('kind') == 'guide':
-        g[1]["@type"] = "WebPage"
-        g.append({"@type": "Article", "headline": pg['h1'][i], "description": pg['desc'][i], "inLanguage": lang,
+    if pg.get('kind') in ARTICLE_KINDS:
+        idx = GUIDES_INDEX if pg['kind'] == 'guide' else NEWS_INDEX
+        g.append({"@type": "Article" if pg['kind'] == 'guide' else "NewsArticle", "headline": pg['h1'][i], "description": pg['desc'][i], "inLanguage": lang,
                   "image": SITE + '/img/' + pg['img'], "datePublished": pg['published'], "dateModified": pg['updated'],
                   "author": {"@id": SITE + "/#org"}, "publisher": {"@id": SITE + "/#org"}, "mainEntityOfPage": absu(lang, pg['slug'])})
         g.append({"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home" if lang == 'en' else "Inicio", "item": absu(lang, '')},
-            {"@type": "ListItem", "position": 2, "name": GUIDES_INDEX['nav'][i], "item": absu(lang, 'guides')},
+            {"@type": "ListItem", "position": 2, "name": idx['nav'][i], "item": absu(lang, idx['slug'])},
             {"@type": "ListItem", "position": 3, "name": pg['h1'][i], "item": absu(lang, pg['slug'])}]})
     elif pg['slug']:
         g.append({"@type": "BreadcrumbList", "itemListElement": [
@@ -359,6 +375,9 @@ def ld(pg, lang):
     if pg['slug'] == 'guides':
         g[1]["@type"] = "CollectionPage"
         g.append({"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": k + 1, "url": absu(lang, 'guides/' + x['slug']), "name": x['h1'][i]} for k, x in enumerate(GUIDES)]})
+    if pg['slug'] == 'news':
+        g[1]["@type"] = "CollectionPage"
+        g.append({"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": k + 1, "url": absu(lang, 'news/' + x['slug']), "name": x['h1'][i]} for k, x in enumerate(NEWS)]})
     if pg.get('cat'):
         g.append({"@type": "ItemList", "name": pg['h1'][i], "itemListElement": [
             {"@type": "ListItem", "position": k + 1, "name": p[3][i], "description": p[5][i], "image": SITE + f"/img/{p[2][0]}.jpg"}
@@ -381,7 +400,7 @@ def render(pg, lang):
 <link rel="alternate" hreflang="en" href="{absu('en', s)}">
 <link rel="alternate" hreflang="es" href="{absu('es', s)}">
 <link rel="alternate" hreflang="x-default" href="{absu('en', s)}">
-<meta property="og:type" content="{'article' if pg.get('kind') == 'guide' else 'website'}">{f'<meta property="article:published_time" content="{pg["published"]}">' if pg.get('kind') == 'guide' else ''}
+<meta property="og:type" content="{'article' if pg.get('kind') in ARTICLE_KINDS else 'website'}">{f'<meta property="article:published_time" content="{pg["published"]}">' if pg.get('kind') in ARTICLE_KINDS else ''}
 <meta property="og:site_name" content="Lion Fashion">
 <meta property="og:locale" content="{'en_US' if lang=='en' else 'es_419'}">
 <meta property="og:title" content="{esc(pg["title"][i])}">
@@ -412,7 +431,7 @@ def render(pg, lang):
         body = translate(body)
         body = re.sub(r'href="/(?!/|img/|assets/|favicon)', 'href="/es/', body)
         body = re.sub(r'aria-label="Colorway (\d)"', r'aria-label="Color \1"', body)
-    if pg.get('kind') == 'guide':
+    if pg.get('kind') in ARTICLE_KINDS:
         body = body.replace('@@ARTICLE@@', article_html(pg, lang))
     body = body.replace('@@EN@@', url('en', s)).replace('@@ES@@', url('es', s))
     body = body.replace(f'data-l="{lang}"', f'data-l="{lang}" aria-current="true"')
@@ -448,7 +467,7 @@ def main():
     lm_path = os.path.join(SRC, 'lastmod.json')
     lm = json.load(open(lm_path)) if os.path.exists(lm_path) else {}
     lastmod = {}
-    for pg in PAGES + GUIDE_PAGES:
+    for pg in PAGES + GUIDE_PAGES + NEWS_PAGES:
         for lang in ('en', 'es'):
             d = os.path.join(OUT, *(['es'] if lang == 'es' else []), *pg['slug'].split('/')) if pg['slug'] else os.path.join(OUT, *(['es'] if lang == 'es' else []))
             os.makedirs(d, exist_ok=True)
@@ -466,7 +485,7 @@ def main():
     open(os.path.join(OUT, '404.html'), 'w').write(nf)
     # sitemap + robots
     rows = []
-    for pg in PAGES + GUIDE_PAGES:
+    for pg in PAGES + GUIDE_PAGES + NEWS_PAGES:
         alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{absu(l2, pg["slug"])}"/>' for l, l2 in (('en','en'),('es','es'),('x-default','en')))
         for lang in ('en', 'es'):
             rows.append(f'  <url><loc>{absu(lang, pg["slug"])}</loc><lastmod>{lastmod[url(lang, pg["slug"])][1]}</lastmod>{alts}</url>')
@@ -481,7 +500,7 @@ def main():
     }, indent=2) + '\n')
     if MISSING:
         print('Untranslated English text in Spanish pages:'); [print('  -', m) for m in MISSING]; sys.exit(1)
-    print(f'Built {len(PAGES + GUIDE_PAGES)*2} pages for {SITE}')
+    print(f'Built {len(PAGES + GUIDE_PAGES + NEWS_PAGES)*2} pages for {SITE}')
 
 if __name__ == '__main__':
     main()
