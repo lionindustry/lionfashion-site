@@ -13,6 +13,8 @@ All site files are in `public/`. Cloudflare Workers deploys this repository auto
 | `/womens-underwear-manufacturer/` | `/es/womens-underwear-manufacturer/` |
 | `/thermal-underwear-manufacturer/` | `/es/thermal-underwear-manufacturer/` |
 | `/factory/` | `/es/factory/` |
+| `/guides/`, `/guides/<slug>/` | `/es/guides/`, `/es/guides/<slug>/` |
+| `/news/`, `/news/<slug>/` | `/es/news/`, `/es/news/<slug>/` |
 | `/faq/` | `/es/faq/` |
 
 The pages are generated. Don't edit the HTML in `public/` by hand; edit the sources and rebuild:
@@ -20,6 +22,8 @@ The pages are generated. Don't edit the HTML in `public/` by hand; edit the sour
     python3 tools/build.py
 
 - `tools/build.py`: page list, titles and descriptions (EN/ES), product styles, FAQ, structured data, sitemap, robots, 404.
+- `tools/guides.py`: buyer guides (EN/ES).
+- `tools/news.py`: weekly market news articles (EN/ES) with their sources. Add a new entry to `NEWS`; the index lists them newest first, article pages carry NewsArticle structured data.
 - `source/sections.html`: the English text of the shared sections (hero, programs, process, compliance, factory stages, fabrics, contact form).
 - `source/es_base.json` and `ES_NEW` in `build.py`: Spanish translations. The build stops and lists any English text with no Spanish.
 - `source/DOMAIN`: the site's domain (used for canonical links, hreflang, sitemap and `wrangler.jsonc`).
