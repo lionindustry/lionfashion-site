@@ -166,6 +166,82 @@ dict(
   ('Jones Day: California textile EPR, next steps for brands and retailers before July 1 (March 2026)', 'https://trendingnowinesg.jonesday.com/post/102mm01/california-textile-eprnext-steps-for-brands-and-retailers-before-july-1'),
  ],
 ),
+dict(
+ slug='cotton-prices-fiber-mix-underwear-fabric-costs-2027',
+ published='2026-12-22', updated='2026-12-22',
+ img='w-pima-grey.jpg', img_alt=('Grey Pima cotton women\'s briefs', 'Braguitas de algodón Pima en gris'),
+ related=['guides/underwear-fabric-guide', 'womens-underwear-manufacturer', 'mens-underwear-manufacturer', 'factory'],
+ title=('Cotton Prices, Pima Supply and Fiber Mix: 2027 Underwear Fabric Costs | Lion Fashion',
+        'Precio del algodón, Pima y mezcla de fibras: costos de tela 2027 | Lion Fashion'),
+ desc=("Why underwear fabric costs are moving into 2027: a smaller US cotton and Pima crop, the tightest world cotton stocks in 15 years, synthetics at record output and Lenzing's shift to premium cellulosic fibers.",
+       'Por qué se mueven los costos de tela para ropa interior hacia 2027: menos algodón y Pima en EE. UU., las existencias mundiales más bajas en 15 años, récord de fibras sintéticas y el giro de Lenzing hacia celulósicas premium.'),
+ h1=('Dearer cotton, scarcer Pima, more polyester: what the 2026 fiber market means for underwear fabric costs',
+     'Algodón más caro, menos Pima y más poliéster: lo que el mercado de fibras de 2026 significa para el costo de la ropa interior'),
+ lead=("Cotton spent most of 2025 cheap. That is changing: the US crop is the smallest in years, world stocks are the tightest in a decade and a half, and the extra-long-staple cotton behind premium underwear is in shorter supply. At the same time synthetics keep growing and the biggest maker of modal and lyocell is reshaping its business. Here is what the data shows for brands costing their 2027 programs.",
+       'Durante casi todo 2025 el algodón fue barato. Eso está cambiando: la cosecha de Estados Unidos es la más pequeña en años, las existencias mundiales son las más ajustadas en década y media y escasea el algodón de fibra extralarga que se usa en la ropa interior premium. Mientras tanto, las fibras sintéticas siguen creciendo y el mayor fabricante de modal y lyocell está reorganizando su negocio. Esto dicen los datos a las marcas que calculan costos para 2027.'),
+ body=('''
+<h2>A smaller US crop and the tightest world stocks in 15 years</h2>
+<p>The US Department of Agriculture's December 2026 Cotton and Wool Outlook puts the 2026/27 US crop at about 12.65 million bales, 9% less than the season before. Around 22% of planted area was abandoned, against nearly 16% a year earlier, and the average yield of 743 pounds per acre would be the lowest since 2003/04. US ending stocks are forecast at 3.0 million bales, the smallest stocks-to-use ratio in a decade.</p>
+<p>The squeeze is global. USDA expects world production to fall about 5% to 115.9 million bales while mill use rises to 122.9 million, so world ending stocks drop to 67.7 million bales, the lowest in 15 years. The agency projects the US upland farm price at 78 cents per pound for 2026/27, against 62.2 cents in 2025/26, and expects the Cotlook A Index, the benchmark for cotton traded internationally, to average its highest level in four years. In February, USDA's own Outlook Forum had still forecast a farm price of 63 cents, so the change during the year was large.</p>
+<p>Spinners have noticed. Cotton Incorporated's August 2026 economic letter recorded the A Index climbing from 90 to 95 cents per pound and noted that mills around the world had been hesitant to buy at those prices, with higher energy costs and tight consumer budgets as headwinds.</p>
+
+<h2>Less extra-long-staple cotton for premium basics</h2>
+<p>Pima and other extra-long-staple (ELS) cottons make the smooth, strong yarns used in premium briefs, boxer briefs and bras, including the American Pima sold under the Supima name. USDA forecasts the 2026/27 US ELS crop at 346,000 bales, below the 405,000 bales of 2025/26, with harvested area at a five-year low. The previous season had already fallen 18%, according to the February Outlook Forum. None of these reports gives a price for Pima, but a shrinking crop in a tight cotton market is a reason to confirm premium-cotton fabric prices early rather than assume last year's.</p>
+
+<h2>Synthetics set another record</h2>
+<p>Cotton's tighter supply comes as the overall fiber market leans further toward synthetics. Textile Exchange's Materials Market Report 2026, as reported by Resource Recycling and Just Style, counted a record 139 million tonnes of fiber produced in 2025, up from 132 million. Polyester made up 59% of the total, about 82.5 million tonnes, and 88% of it was virgin rather than recycled. Virgin fossil-based fibers rose from 81 to 86 million tonnes. Cotton held 18% of the market and man-made cellulosic fibers such as viscose, modal and lyocell 7%.</p>
+<p>Recycled content remains small outside a group of committed brands. In the previous edition, covering 2024, recycled polyester was about 12% of polyester output, recycled cellulosic fiber about 1.1% of cellulosic output, and less than 1% of all fiber came from recycled textiles. The 384 companies in Textile Exchange's benchmark do much better, at 76% recycled polyester in 2025, but most of that comes from PET bottles: only about 1.5% came from old textiles.</p>
+
+<h2>Lenzing bets on premium cellulosics</h2>
+<p>Lenzing, the Austrian producer of TENCEL lyocell and modal and LENZING ECOVERO viscose, reported revenue of about EUR 1.93 billion for January to September 2026, down 2.3%, partly because it is deliberately cutting low-margin standard fibers. Under its new "Grow Nonwovens. Reset Textile" strategy, the company plans to focus its textile business on differentiated premium segments, move capacity toward nonwoven fibers for hygiene and filtration, and close its Heiligenkreuz site by the end of the first quarter of 2027 and Grimsby by the end of 2027. In its half-year report it pointed to volatile energy and raw material prices, weak consumer demand and stronger competition from Asia.</p>
+<p>For underwear buyers this means branded modal and lyocell remain available, but positioned as premium specialty fibers rather than commodities. Unbranded cellulosics and blends are a different supply chain with their own price and certification questions.</p>
+
+<h2>What this means for a brand planning production</h2>
+<ul>
+<li><b>Fix fabric prices early.</b> With cotton forecast well above last season, quote and confirm cotton and Pima fabric for 2027 programs sooner, and ask for a price validity date on every quotation.</li>
+<li><b>Review the fiber mix style by style.</b> A cotton-modal or cotton-elastane body can keep the hand feel buyers expect while spreading cotton risk; our <a href="/guides/underwear-fabric-guide/">underwear fabric guide</a> compares cotton, Pima, modal, lyocell, silk and plant-based options.</li>
+<li><b>Check claims before you print them.</b> If a style is sold as "Supima", "TENCEL" or "recycled", keep the fiber documentation that supports the label. Our fabric mill holds OEKO-TEX STANDARD 100 certificate 2601022, the garment factory passed an amfori BSCI audit, and final inspection is at AQL 2.5; see the <a href="/factory/">factory page</a>.</li>
+<li><b>Plan the calendar.</b> Bulk production takes 35 days after pre-production sample approval, so a fabric decision made in January leaves room for spring and summer deliveries.</li>
+</ul>
+<p>If you are costing a <a href="/womens-underwear-manufacturer/">women's</a>, <a href="/mens-underwear-manufacturer/">men's</a> or <a href="/thermal-underwear-manufacturer/">thermal</a> program for 2027, <a href="#contact">send us your styles, fabrics and quantities</a> and we will quote alternatives in more than one fiber so you can compare. This article is general market information, not a price forecast or investment advice.</p>
+''', '''
+<h2>Menos algodón en EE. UU. y las existencias mundiales más bajas en 15 años</h2>
+<p>El informe de perspectivas de algodón y lana del Departamento de Agricultura de EE. UU. (USDA) de diciembre de 2026 calcula la cosecha estadounidense 2026/27 en unos 12.65 millones de pacas, un 9% menos que la anterior. Se abandonó cerca del 22% de la superficie sembrada, frente a casi el 16% un año antes, y el rendimiento medio de 743 libras por acre sería el más bajo desde 2003/04. Las existencias finales del país quedarían en 3.0 millones de pacas, la menor relación entre existencias y uso en diez años.</p>
+<p>El ajuste no es solo estadounidense. El USDA prevé que la producción mundial baje alrededor de un 5%, a 115.9 millones de pacas, mientras el consumo de las hilanderías sube a 122.9 millones; así, las existencias mundiales caen a 67.7 millones de pacas, el nivel más bajo en 15 años. Para 2026/27 proyecta un precio al productor de 78 centavos por libra para el algodón upland, frente a 62.2 centavos en 2025/26, y espera que el índice Cotlook A, la referencia del comercio internacional, alcance su promedio más alto en cuatro años. En febrero, el propio foro de perspectivas del USDA todavía pronosticaba 63 centavos: el giro a lo largo del año fue fuerte.</p>
+<p>Las hilanderías ya lo notan. La carta económica de agosto de 2026 de Cotton Incorporated registró una subida del índice A de 90 a 95 centavos por libra y señaló que las fábricas de todo el mundo dudaban en comprar a esos precios, con la energía más cara y los presupuestos ajustados de los consumidores como frenos.</p>
+
+<h2>Menos algodón de fibra extralarga para los básicos premium</h2>
+<p>El Pima y otros algodones de fibra extralarga (ELS) dan los hilos suaves y resistentes de los slips, bóxers y sujetadores de gama alta, entre ellos el Pima estadounidense que se vende con la marca Supima. El USDA estima la cosecha ELS de EE. UU. 2026/27 en 346 000 pacas, por debajo de las 405 000 de 2025/26, con la superficie cosechada en su mínimo de cinco años. La temporada anterior ya había caído un 18%, según el foro de febrero. Ninguno de estos informes da un precio para el Pima, pero una cosecha menor en un mercado ajustado es motivo suficiente para confirmar pronto el precio de las telas de algodón premium en lugar de suponer el del año pasado.</p>
+
+<h2>Las fibras sintéticas marcan otro récord</h2>
+<p>La menor oferta de algodón llega cuando el mercado de fibras se inclina todavía más hacia las sintéticas. El informe Materials Market Report 2026 de Textile Exchange, según Resource Recycling y Just Style, contabilizó un récord de 139 millones de toneladas de fibra producidas en 2025, frente a 132 millones el año anterior. El poliéster representó el 59%, unos 82.5 millones de toneladas, y el 88% de él era virgen, no reciclado. Las fibras vírgenes de origen fósil pasaron de 81 a 86 millones de toneladas. El algodón tuvo el 18% del mercado y las fibras celulósicas artificiales, como la viscosa, el modal y el lyocell, el 7%.</p>
+<p>El contenido reciclado sigue siendo escaso fuera de un grupo de marcas comprometidas. En la edición anterior, con datos de 2024, el poliéster reciclado era cerca del 12% de todo el poliéster, la celulósica reciclada alrededor del 1.1% de su categoría y menos del 1% de toda la fibra provenía de textiles reciclados. Las 384 empresas del índice de referencia de Textile Exchange lo hacen mucho mejor, con un 76% de poliéster reciclado en 2025, aunque casi todo procede de botellas PET: solo un 1.5% salió de ropa usada.</p>
+
+<h2>Lenzing apuesta por las celulósicas premium</h2>
+<p>Lenzing, el fabricante austriaco de TENCEL lyocell y modal y de la viscosa LENZING ECOVERO, facturó unos 1930 millones de euros entre enero y septiembre de 2026, un 2.3% menos, en parte porque está reduciendo a propósito las fibras estándar de bajo margen. Con su nueva estrategia "Grow Nonwovens. Reset Textile", la empresa quiere concentrar su negocio textil en segmentos premium diferenciados, pasar capacidad a fibras para no tejidos de higiene y filtración, y cerrar su planta de Heiligenkreuz antes del final del primer trimestre de 2027 y la de Grimsby antes de que termine 2027. En su informe semestral mencionó la volatilidad de la energía y las materias primas, una demanda de consumo débil y más competencia de Asia.</p>
+<p>Para quien compra ropa interior, el modal y el lyocell de marca seguirán disponibles, pero como fibras de especialidad premium y no como materia prima corriente. Las celulósicas sin marca y sus mezclas forman otra cadena de suministro, con sus propias preguntas de precio y certificación.</p>
+
+<h2>Qué significa para una marca que planifica su producción</h2>
+<ul>
+<li><b>Cierre pronto el precio de la tela.</b> Con un algodón previsto bastante por encima de la temporada pasada, conviene cotizar y confirmar antes las telas de algodón y Pima de 2027 y pedir una fecha de validez en cada cotización.</li>
+<li><b>Revise la mezcla de fibras modelo por modelo.</b> Un cuerpo de algodón con modal o con elastano puede mantener el tacto que espera el cliente y repartir el riesgo del algodón. Nuestra <a href="/guides/underwear-fabric-guide/">guía de telas para ropa interior</a> compara algodón, Pima, modal, lyocell, seda y fibras de origen vegetal.</li>
+<li><b>Respalde lo que dice la etiqueta.</b> Si un modelo se vende como "Supima", "TENCEL" o "reciclado", guarde la documentación de la fibra que lo justifica. Nuestra tejeduría tiene el certificado OEKO-TEX STANDARD 100 n.º 2601022, la fábrica de prendas aprobó una auditoría amfori BSCI y la inspección final se hace con AQL 2.5; vea la <a href="/factory/">página de la fábrica</a>.</li>
+<li><b>Ordene el calendario.</b> La producción tarda 35 días desde la aprobación de la muestra de preproducción, así que decidir la tela en enero deja margen para entregas de primavera y verano.</li>
+</ul>
+<p>¿Está calculando un programa de <a href="/womens-underwear-manufacturer/">mujer</a>, <a href="/mens-underwear-manufacturer/">hombre</a> o <a href="/thermal-underwear-manufacturer/">ropa térmica</a> para 2027? <a href="#contact">Envíenos sus modelos, telas y cantidades</a> y le cotizaremos alternativas en más de una fibra para que pueda compararlas. Este artículo es información general de mercado, no un pronóstico de precios ni asesoría de inversión.</p>
+'''),
+ sources=[
+  ('USDA Economic Research Service: Cotton and Wool Outlook, December 2026', 'https://ers.usda.gov/publications/116025'),
+  ('USDA Agricultural Outlook Forum: Cotton Outlook (February 2026)', 'https://www.usda.gov/sites/default/files/documents/2026AOF-cotton-outlook.pdf'),
+  ('Cotton Incorporated: Monthly Economic Letter, August 2026', 'https://cottonworks.com/wp-content/uploads/2026/08/2026-08-Monthly-Economic-Letter.pdf'),
+  ('Resource Recycling: Textile Exchange reports progress in production (September 2026)', 'https://resource-recycling.com/recycling/2026/09/22/textile-exchange-reports-progress-in-production/'),
+  ('Just Style: Virgin fossil-based fibres drive record global production (October 2026)', 'https://www.just-style.com/newsletters/virgin-fossil-based-fibres-drive-record-global-production'),
+  ('Texdata: Global fiber production reaches record levels in 2024 (Textile Exchange Materials Market Report 2025)', 'https://www.texdata.com/news/Man-MadeFibers/22094.html'),
+  ('FashionUnited: Lenzing reports revenue decline and higher loss (November 2026)', 'https://fashionunited.com/news/business/lenzing-reports-revenue-decline-and-higher-loss/2026110575566'),
+  ('Modaes: Lenzing\'s losses widened through September despite improved margins in the quarter (November 2026)', 'https://www.modaes.com/global/companies/lenzings-losses-widened-by-24-through-september-despite-improved-margins-in-the-quarter'),
+  ('Lenzing AG: half-year 2026 results and strategic transformation agenda (August 2026)', 'https://www.ots.at/presseaussendung/EQS_20260805_EQS0006/eqs-news-lenzing-reports-strongly-improved-half-year-results-and-accelerates-strategic-transformation-agenda'),
+ ],
+),
 ]
 
 NEWS_INDEX = dict(
