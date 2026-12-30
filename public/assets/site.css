@@ -56,7 +56,10 @@ nav.links a:hover{color:var(--ink)}
 .btn:hover{filter:brightness(1.08)}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
 .lang{display:flex;border:1px solid var(--line);border-radius:2px;overflow:hidden;flex:none}
-@media (max-width:860px){nav.links{display:none}.top .lang{margin-left:auto}}
+.top .btn{white-space:nowrap;flex:none}
+@media (max-width:1320px){nav.links{gap:16px}}
+@media (max-width:1180px){.mark>span:last-child{display:none}}
+@media (max-width:1000px){nav.links{display:none}.top .lang{margin-left:auto}}
 @media (max-width:480px){.top .wrap{gap:10px}.top .btn{padding:10px 12px;font-size:.84rem}}
 @media (max-width:1100px){.mark>span:last-child{display:none}}
 @media (max-width:480px){.mark b{display:none}}
@@ -289,6 +292,10 @@ footer .lf{margin-bottom:4px}
 .prose a{color:var(--accent);font-weight:600}
 .prose table{min-width:560px;font-size:.9rem}
 .prose td:first-child{white-space:normal}
+.prose ol.sources{margin-top:14px;padding-left:22px;font-size:.88rem;line-height:1.55;color:var(--muted)}
+.prose ol.sources li{margin-top:6px}
+.prose ol.sources a{font-weight:500;overflow-wrap:anywhere}
+.gcard .gdate{font-size:.74rem;color:var(--muted);letter-spacing:.04em}
 .acta{margin-top:48px;padding:26px 26px 24px;background:var(--paper-2);border:1px solid var(--line);display:grid;gap:10px}
 .acta h2{font-size:1.5rem}
 .acta p{color:var(--muted)}
