@@ -242,6 +242,89 @@ dict(
   ('Lenzing AG: half-year 2026 results and strategic transformation agenda (August 2026)', 'https://www.ots.at/presseaussendung/EQS_20260805_EQS0006/eqs-news-lenzing-reports-strongly-improved-half-year-results-and-accelerates-strategic-transformation-agenda'),
  ],
 ),
+dict(
+ slug='us-intimates-retail-2026-specialists-mass-market-sizing',
+ published='2026-12-29', updated='2026-12-29',
+ img='m-seamless-black.jpg', img_alt=('Black seamless underwear', 'Ropa interior sin costuras en negro'),
+ related=['guides/how-to-start-a-private-label-underwear-brand', 'guides/oem-vs-odm-underwear', 'womens-underwear-manufacturer', 'mens-underwear-manufacturer'],
+ title=('US Intimates Retail 2026: Specialists Grow, Mass Market Slows | Lion Fashion',
+        'Ropa interior en EE. UU. 2026: crecen los especialistas | Lion Fashion'),
+ desc=("What 2026 results from Victoria's Secret, Aerie and Gildan-Hanes say about US underwear demand: specialist brands growing double digits, a softer mass channel, shifting bra sizes and a steady Mexican consumer.",
+       'Lo que dicen los resultados de 2026 de Victoria\'s Secret, Aerie y Gildan-Hanes sobre la demanda de ropa interior en EE. UU.: especialistas que crecen a doble dígito, un canal masivo más débil, tallas que cambian y un consumidor mexicano estable.'),
+ h1=('Specialists up, mass market down: what 2026 retail results say about underwear demand',
+     'Especialistas al alza, canal masivo a la baja: lo que dicen los resultados de 2026 sobre la demanda de ropa interior'),
+ lead=("US shoppers did not stop buying underwear in 2026, but they changed where and how they bought it. Brands with a clear specialist identity posted double-digit growth through the autumn, while one of the largest makers of everyday basics cut its forecast on weaker demand. Add a shift in bra sizes linked to weight-loss drugs, and the picture for 2027 assortments looks different from a year ago.",
+       'En 2026 los consumidores estadounidenses no dejaron de comprar ropa interior, pero cambiaron dónde y cómo la compran. Las marcas con una identidad especializada clara crecieron a doble dígito durante el otoño, mientras uno de los mayores fabricantes de básicos de uso diario recortó su previsión por una demanda más débil. Si se suma el cambio de tallas de sujetador ligado a los medicamentos para bajar de peso, el panorama para los surtidos de 2027 es distinto al de hace un año.'),
+ body=('''
+<h2>Victoria's Secret: six quarters of growth</h2>
+<p>Victoria's Secret &amp; Co. reported net sales of about $1.64 billion for the quarter that ended on October 31, 2026, up 11% on a year earlier and above its own guidance of $1.57 to $1.60 billion. Comparable sales rose 10%, the sixth quarter in a row of comparable growth, according to chief executive Hillary Super, who described the gains as broad-based across Victoria's Secret, PINK and beauty. North American stores grew about 11.5% and international sales about 22%, while the direct (online) channel grew a more modest 4%.</p>
+<p>The company raised its full-year 2026 sales forecast to between $7.20 and $7.24 billion, against $6.55 billion in 2025. It is also narrowing its focus: the release says it is winding down the Adore Me business, a process expected to be substantially complete by mid-2027, to concentrate on its two core brands.</p>
+
+<h2>Aerie keeps outgrowing its parent</h2>
+<p>At AEO Inc., the Aerie intimates and comfort brand, together with its OFFLINE activewear line, grew revenue 22% to about $565 million in the same quarter, with comparable sales up 18%. The American Eagle denim brand, by contrast, saw revenue slip 2%. Aerie and OFFLINE opened 13 stores in the quarter and closed two, bringing the brand to 346 locations, and the group guided to high-single-digit comparable growth for the holiday quarter. Executive chairman and CEO Jay Schottenstein called the two brands meaningful growth drivers.</p>
+
+<h2>The mass channel softens</h2>
+<p>The picture is different for everyday basics sold through mass retailers. Gildan, which now owns HanesBrands, reported third-quarter sales up 61% to $1.47 billion, almost entirely because of the acquisition. On a like-for-like (pro forma) basis, its retail segment, which now includes HanesBrands, fell about 7%; FashionUnited reports that the company pointed to subdued store traffic, cautious inventory commitments from key retail partners and product availability constraints. Chief executive Glenn Chamandy said the results reflected a more subdued demand environment. Gildan cut its 2026 revenue outlook from $6.0 to $6.2 billion to $5.4 to $5.5 billion and withdrew its three-year targets.</p>
+<p>Both Victoria's Secret and Gildan also recorded refunds of tariffs collected under the International Emergency Economic Powers Act (IEEPA), which flattered margins this year. Gildan's third-quarter margin included $177 million of such refunds, and Victoria's Secret booked about $142 million of recoveries in the first nine months. These are one-off gains, not a sign that sourcing costs have fallen.</p>
+
+<h2>Sizes are moving</h2>
+<p>A quieter trend may matter as much for product planning. In a report covered by Retail Dive in March 2026, market researcher Circana found that about 23% of US households were using GLP-1 weight-loss medications, and that 80% of those households expected to need new clothing as their size changed. In intimates, Circana saw sales of larger bras (band sizes of 42 and up and D cups) slow while mid and smaller sizes grew, which it described as an early sign of a potentially major shift. Circana expects categories built around wellness, body change and comfort to outperform a modestly growing apparel market.</p>
+
+<h2>Comfort brands go physical</h2>
+<p>The growth names share a comfort-first, brand-led position, and they are investing in stores rather than relying on online sales alone. Skims, the shapewear and underwear brand, raised $225 million at a $5 billion valuation in November 2025, with the stated aim of expanding its retail footprint, according to MediaPost. The Victoria's Secret numbers point the same way: its stores grew faster than its online channel this autumn.</p>
+
+<h2>Mexico: steady, price-sensitive demand</h2>
+<p>South of the border, demand is stable rather than booming. FashionUnited's August 2026 Mexico data shows clothing and footwear prices up about 2.2% year on year, real sales at clothing and footwear retailers up 2.0% in July, and same-store sales at the ANTAD retail association up 1.7% in August. Consumer confidence was flat on the year, while a peso roughly 10% stronger against the dollar than a year earlier makes dollar-priced imports cheaper for Mexican buyers.</p>
+
+<h2>What this means for a brand planning production</h2>
+<ul>
+<li><b>Compete on product, not only price.</b> Growth in 2026 went to brands with a clear identity and comfort story, while undifferentiated basics struggled in the mass channel. Fabric, fit and finish are where a private label stands out; our guide to <a href="/guides/oem-vs-odm-underwear/">OEM vs ODM underwear</a> explains how to develop your own styles or start from existing ones.</li>
+<li><b>Review your size curve.</b> If you sell bras, bralettes or shapewear, check your own sell-through by size before repeating last year's ratios, and keep reorder quantities flexible.</li>
+<li><b>Plan in smaller, faster drops.</b> Bulk production takes 35 days after pre-production sample approval, which allows repeat orders on styles that sell instead of one large bet.</li>
+<li><b>Keep the paperwork ready for retail partners.</b> Our fabric mill holds OEKO-TEX STANDARD 100 certificate 2601022, the garment factory passed an amfori BSCI audit, and final inspection is at AQL 2.5; see the <a href="/factory/">factory page</a>.</li>
+</ul>
+<p>Planning a <a href="/womens-underwear-manufacturer/">women's</a> or <a href="/mens-underwear-manufacturer/">men's</a> range for 2027, or <a href="/guides/how-to-start-a-private-label-underwear-brand/">starting a private-label brand</a>? <a href="#contact">Send us your styles and target quantities</a> and we will come back with options and a quote. This article is general market information based on public company reports, not investment advice.</p>
+''', '''
+<h2>Victoria's Secret: seis trimestres de crecimiento</h2>
+<p>Victoria's Secret &amp; Co. vendió unos 1640 millones de dólares en el trimestre cerrado el 31 de octubre de 2026, un 11% más que un año antes y por encima de su propia previsión de 1570 a 1600 millones. Las ventas comparables subieron un 10%. Según su directora general, Hillary Super, es el sexto trimestre seguido de crecimiento comparable, con avances repartidos entre Victoria's Secret, PINK y belleza. Las tiendas de Norteamérica crecieron cerca de un 11.5% y las ventas internacionales alrededor de un 22%; el canal directo (en línea) avanzó solo un 4%.</p>
+<p>La empresa elevó su previsión de ventas para todo 2026 a entre 7200 y 7240 millones de dólares, frente a 6550 millones en 2025. Además, se concentra en lo esencial: el comunicado indica que está cerrando el negocio de Adore Me, algo que debería estar prácticamente terminado a mediados de 2027, para centrarse en sus dos marcas principales.</p>
+
+<h2>Aerie sigue creciendo más que su matriz</h2>
+<p>En AEO Inc., la marca de lencería y ropa cómoda Aerie, junto con su línea deportiva OFFLINE, aumentó sus ingresos un 22%, hasta unos 565 millones de dólares, en el mismo trimestre, con ventas comparables un 18% más altas. La marca de mezclilla American Eagle, en cambio, bajó un 2%. Aerie y OFFLINE abrieron 13 tiendas y cerraron dos en el trimestre, hasta sumar 346 puntos de venta, y el grupo espera un crecimiento comparable de un dígito alto en la temporada navideña. Su presidente ejecutivo y director general, Jay Schottenstein, las calificó como motores de crecimiento importantes.</p>
+
+<h2>Se enfría el canal masivo</h2>
+<p>Con los básicos de uso diario que se venden en grandes cadenas la historia es otra. Gildan, que ahora es dueña de HanesBrands, informó ventas del tercer trimestre un 61% más altas, de 1470 millones de dólares, casi todo por efecto de la adquisición. En términos comparables (proforma), su segmento minorista, que ahora incluye a HanesBrands, cayó cerca de un 7%. Según FashionUnited, la empresa lo atribuyó a menos tráfico en tiendas, a compromisos de inventario prudentes de sus principales clientes minoristas y a limitaciones de disponibilidad de producto. Su director general, Glenn Chamandy, habló de un entorno de demanda más apagado. Gildan bajó su previsión de ingresos para 2026 de 6000-6200 millones a 5400-5500 millones de dólares y retiró sus objetivos a tres años.</p>
+<p>Tanto Victoria's Secret como Gildan registraron además devoluciones de los aranceles cobrados al amparo de la ley IEEPA (International Emergency Economic Powers Act), que mejoraron sus márgenes este año. El margen del tercer trimestre de Gildan incluyó 177 millones de dólares por ese concepto y Victoria's Secret contabilizó unos 142 millones en los primeros nueve meses. Son ingresos extraordinarios, no una señal de que hayan bajado los costos de abastecimiento.</p>
+
+<h2>Las tallas se están moviendo</h2>
+<p>Hay una tendencia menos visible que puede pesar igual en la planificación del producto. En un informe que Retail Dive publicó en marzo de 2026, la consultora Circana calculó que cerca del 23% de los hogares estadounidenses usaba medicamentos GLP-1 para bajar de peso y que el 80% de ellos esperaba necesitar ropa nueva por el cambio de talla. En lencería, Circana observó que se frenaban las ventas de sujetadores grandes (contorno 42 o más y copa D) mientras crecían las tallas medianas y pequeñas, y lo describió como un primer indicio de un cambio que podría ser importante. La consultora prevé que las categorías ligadas al bienestar, al cambio corporal y a la comodidad superen a un mercado de ropa que crecerá poco.</p>
+
+<h2>Las marcas de comodidad apuestan por la tienda física</h2>
+<p>Las marcas que crecen tienen en común una propuesta centrada en la comodidad y en la marca, y están invirtiendo en tiendas en lugar de depender solo de la venta en línea. Skims, la marca de fajas y ropa interior, levantó 225 millones de dólares con una valoración de 5000 millones en noviembre de 2025, con el objetivo declarado de ampliar su red de tiendas, según MediaPost. Las cifras de Victoria's Secret apuntan en la misma dirección: este otoño sus tiendas crecieron más que su canal en línea.</p>
+
+<h2>México: demanda estable y atenta al precio</h2>
+<p>En México la demanda es firme, pero sin euforia. Los datos de agosto de 2026 que recoge FashionUnited muestran precios de ropa y calzado un 2.2% más altos que un año antes, ingresos reales de las tiendas de ropa y calzado un 2.0% mayores en julio y ventas a tiendas iguales de la ANTAD un 1.7% arriba en agosto. La confianza del consumidor quedó al mismo nivel que un año antes, y un peso cerca de un 10% más fuerte frente al dólar abarata las importaciones pagadas en dólares.</p>
+
+<h2>Qué significa para una marca que planifica su producción</h2>
+<ul>
+<li><b>Compita por producto, no solo por precio.</b> En 2026 crecieron las marcas con una identidad clara y una propuesta de comodidad, mientras los básicos sin diferenciación sufrieron en el canal masivo. Tela, horma y acabados son donde una marca privada se distingue; nuestra guía <a href="/guides/oem-vs-odm-underwear/">OEM u ODM en ropa interior</a> explica cómo desarrollar modelos propios o partir de modelos existentes.</li>
+<li><b>Revise su curva de tallas.</b> Si vende sujetadores, bralettes o fajas, mire la rotación real por talla antes de repetir las proporciones del año pasado y mantenga flexibles las cantidades de reposición.</li>
+<li><b>Planifique entregas más pequeñas y frecuentes.</b> La producción tarda 35 días desde la aprobación de la muestra de preproducción, lo que permite repetir los modelos que se venden en lugar de hacer una sola apuesta grande.</li>
+<li><b>Tenga lista la documentación para sus clientes minoristas.</b> Nuestra tejeduría tiene el certificado OEKO-TEX STANDARD 100 n.º 2601022, la fábrica de prendas aprobó una auditoría amfori BSCI y la inspección final se hace con AQL 2.5; vea la <a href="/factory/">página de la fábrica</a>.</li>
+</ul>
+<p>¿Prepara una línea de <a href="/womens-underwear-manufacturer/">mujer</a> o de <a href="/mens-underwear-manufacturer/">hombre</a> para 2027, o quiere <a href="/guides/how-to-start-a-private-label-underwear-brand/">lanzar una marca privada</a>? <a href="#contact">Envíenos sus modelos y cantidades objetivo</a> y le responderemos con opciones y una cotización. Este artículo es información general de mercado basada en informes públicos de las empresas, no asesoría de inversión.</p>
+'''),
+ sources=[
+  ("Victoria's Secret & Co.: Third Quarter 2026 Results (SEC filing, December 2026)", 'https://www.sec.gov/Archives/edgar/data/0001856437/000185643726000029/ex991vsxyq32026earningsrel.htm'),
+  ('AEO Inc.: Third Quarter Fiscal 2026 Results (Business Wire, December 2026)', 'https://www.morningstar.com/news/business-wire/20261202489256/aeo-inc-reports-third-quarter-fiscal-2026-results'),
+  ('FashionUnited: Aerie drives third-quarter revenue growth at American Eagle Outfitters (December 2026)', 'https://fashionunited.com/news/business/aerie-drives-third-quarter-revenue-growth-at-american-eagle-outfitters/2026120376097'),
+  ('FashionUnited: Gildan lowers annual guidance amid demand slowdown (November 2026)', 'https://fashionunited.com/news/business/gildan-lowers-annual-guidance-amid-demand-slowdown/2026110575582'),
+  ('ASI Central: Gildan reports 61.1% sales growth amid weaker demand (November 2026)', 'https://members.asicentral.com/news/industry-news/november-2026/gildan-posts-q3-sales-growth-but-missed-internal-benchmarks/'),
+  ('Retail Dive: GLP-1 users are changing apparel trends (March 2026)', 'https://www.retaildive.com/news/retail-apparel-impact-glp-1-weight-loss-drugs/815662/'),
+  ('MediaPost: Skims reaches $5B, builds out stores with new cash (November 2025)', 'https://www.mediapost.com/publications/article/410682/skims-reaches-5-billion-builds-out-stores-with-n.html'),
+  ('FashionUnited: Fashion pulse: Mexico, August 2026 (October 2026)', 'https://fashionunited.com/news/business/fashion-pulse-mexico-august-2026/2026100975120'),
+ ],
+),
 ]
 
 NEWS_INDEX = dict(
